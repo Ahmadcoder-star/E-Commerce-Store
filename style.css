@@ -1,0 +1,191 @@
+/* Luxury Navbar Style */
+.navbar {
+  background-color: #1a1a1a !important; /* Dark background */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3); /* Soft shadow for depth */
+  border-bottom: 2px solid #b38867; /* A subtle golden line at the bottom */
+}
+
+.navbar-brand,
+.navbar-nav .nav-link {
+  color: #f0f0f0 !important; /* Light text color for contrast */
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.navbar-brand {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #b38867 !important; /* Golden color for the brand name */
+}
+
+.navbar-nav .nav-link:hover {
+  color: #b38867 !important; /* Golden color on hover */
+}
+
+.navbar-nav .nav-item .active {
+    color: #b38867 !important;
+    font-weight: 700;
+}
+
+/* Cart Button Style */
+.navbar .btn-primary {
+  background-color: #b38867;
+  border-color: #b38867;
+  transition: all 0.3s ease;
+}
+
+.navbar .btn-primary:hover {
+  background-color: #a0785a;
+  border-color: #a0785a;
+}
+
+/* Hero Section */
+.hero-section {
+  background: url("../img/hero-bg.jpg") center/cover no-repeat;
+  height: 70vh;
+}
+
+/* Product Cards */
+.product-card {
+  transition: transform 0.3s, box-shadow 0.3s;
+  border: none;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  border-radius: 15px; /* Adds rounded corners */
+  overflow: hidden; /* Ensures image corners are also rounded */
+}
+
+.product-card:hover {
+  transform: translateY(-8px) scale(1.02); /* Lifts and slightly enlarges the card on hover */
+  box-shadow: 0 15px 30px rgba(0,0,0,0.1); /* Deeper shadow on hover */
+  /* border: none; */
+}
+
+.product-card .card-img-top {
+  height: 200px; /* Uniform height for all images */
+  object-fit: cover; /* Ensures images are not distorted */
+}
+
+.product-card .card-body {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.product-card .card-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.product-card p {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #007bff; /* Highlights the price */
+  margin-bottom: 1rem;
+}
+
+.product-card .btn {
+  border-radius: 50px; /* Makes buttons more rounded */
+  padding: 0.5rem 1.5rem;
+  transition: all 0.3s ease;
+  margin-bottom: 5px;
+}
+
+/* Hover effects for buttons */
+.product-card .btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 123, 255, 0.2);
+}
+
+.product-card .btn-outline-info:hover {
+  transform: translateY(-2px);
+}
+
+/* Luxury Admin Page Styles */
+.luxury-admin-body {
+    background-color: #121212; /* Dark background */
+    color: #e0e0e0; /* Light text color */
+    font-family: 'Roboto', sans-serif;
+}
+
+.luxury-admin-body h2,
+.luxury-admin-body h3 {
+    color: #f5f5f5; /* Lighter heading color */
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+}
+
+.luxury-form {
+    background-color: #1e1e1e;
+    padding: 2.5rem;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.luxury-form .form-label {
+    color: #b0b0b0;
+}
+
+.luxury-form .form-control {
+    background-color: #2b2b2b;
+    border: 1px solid #444;
+    color: #f0f0f0;
+}
+
+.luxury-form .form-control:focus {
+    background-color: #3a3a3a;
+    border-color: #7b7b7b;
+    box-shadow: 0 0 0 0.25rem rgba(255, 255, 255, 0.1);
+}
+
+.luxury-btn {
+    background-color: #b38867; /* A subtle golden color */
+    border-color: #b38867;
+    color: #ffffff;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.luxury-btn:hover {
+    background-color: #a0785a;
+    border-color: #a0785a;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(179, 136, 103, 0.3);
+}
+
+.luxury-divider {
+    border-top: 2px solid #555;
+    margin: 3rem 0;
+}
+
+/* Admin Card Style (Previous code) */
+.admin-card {
+  background-color: #2b2b2b !important;
+  color: #f0f0f0;
+  border: 1px solid #333;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+}
+
+.admin-card:hover {
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+  transform: translateY(-2px);
+}
+
+.admin-card .card-title,
+.admin-card p {
+    color: #f0f0f0 !important;
+}
+
+.product-detail-section{
+  min-height: calc(100vh - 70px);
+}
+
+.cart-section{
+  min-height: calc(100vh - 70px);
+}
